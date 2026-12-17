@@ -1,5 +1,7 @@
 # Design job identifier
 
+[![Design job identifier: "Which design job is yours?" with the eleven jobs mapped across six stages](screenshot.png)](https://blue-grid.github.io/job-identifier/)
+
 A short quiz that suggests which design or build job fits you. You pick every answer, one question at a time, and never type anything.
 
 **Try it:** https://blue-grid.github.io/job-identifier/
