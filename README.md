@@ -27,4 +27,4 @@ Job titles and scope differ between companies and team sizes. Your result shows 
 
 ## Run it locally
 
-It is one self-contained HTML file with inline CSS, JavaScript and font, and no build step. Open `job-identifier.html` in any browser.
+It is one self-contained HTML file with inline CSS, JavaScript and font, and no build step. Open `index.html` in any browser.
